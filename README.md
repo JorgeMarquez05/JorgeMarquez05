@@ -25,7 +25,7 @@ I started with low-level C and C++ (memory management, processes, networking) an
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Transcendence**](https://github.com/mistery5677/Transcendence) | Real-time multiplayer chess platform (team of 5). I'm the top contributor and focused on the backend: API, live games over WebSockets, JWT authentication. | NestJS · TypeScript · Socket.IO · PostgreSQL · Prisma · Docker |
+| [**Transcendence**](https://github.com/JorgeMarquez05/Transcendence) | Real-time multiplayer chess platform (team of 5). I'm the top contributor and focused on the backend: API, live games over WebSockets, JWT authentication. | NestJS · TypeScript · Socket.IO · PostgreSQL · Prisma · Docker |
 | [**WebServer**](https://github.com/hbourlot/42-WebServer) | HTTP/1.1 server from scratch with non-blocking I/O and CGI support. | C++ · Sockets · Linux |
 | [**Inception**](https://github.com/JorgeMarquez05/Inception) | Multi-container infrastructure with NGINX (TLS), MariaDB and WordPress. | Docker · Docker Compose · NGINX |
 | [**Minishell**](https://github.com/hbourlot/42-Minishell) | Bash-like shell with pipes, redirections and signal handling. | C · Unix |
